@@ -1,0 +1,114 @@
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 16px;
+  background-image: url(./images/bg-pattern-top-desktop.svg);
+  background-image: url(./images/bg-pattern-bottom-desktop.svg);
+  padding: 110px;
+}
+
+h1 {
+  color: hsl(300, 43%, 22%);
+  font-size: 350%;
+  width: 40%;
+}
+.box {
+  width: 60%;
+}
+.main {
+  display: flex;
+  align-items: center;
+}
+.we {
+  width: 50%;
+  color: hsl(303, 10%, 53%);
+}
+
+.col {
+  width: 50%;
+}
+.im {
+  width: 13%;
+  border-radius: 100%;
+}
+.all {
+  display: flex;
+  align-items: center;
+  gap: calc(20px);
+}
+.fir {
+  background-color: hsl(300, 43%, 22%);
+  width: 25%;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  margin: 10px;
+  margin-bottom: 2cm;
+}
+.fi {
+  background-color: hsl(300, 43%, 22%);
+  width: 25%;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  margin: 10px;
+  margin-bottom: 1cm;
+  margin-top: 1cm;
+}
+.f {
+  background-color: hsl(300, 43%, 22%);
+  width: 25%;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  margin: 10px;
+  margin-top: 2cm;
+  height: 6cm;
+}
+.s {
+  display: flex;
+  gap: calc(10px);
+}
+.s1 {
+  background-color: hsl(300, 24%, 96%);
+  padding: 10px 45px;
+  border-radius: 10px;
+  margin-right: 2cm;
+  margin-bottom: 20px;
+}
+.s2 {
+  background-color: hsl(300, 24%, 96%);
+  padding: 10px 45px;
+  border-radius: 10px;
+  margin-right: 1cm;
+  margin-left: 1cm;
+  margin-bottom: 20px;
+}
+.s3 {
+  background-color: hsl(300, 24%, 96%);
+  padding: 10px 45px;
+  border-radius: 10px;
+  margin-left: 2cm;
+}
+.main2 {
+  color: hsl(300, 43%, 22%);
+}
+.trail {
+  display: flex;
+
+  align-items: center;
+  gap: calc(20px);
+}
+.pur {
+  color: hsl(333, 80%, 67%);
+}
+
+/* @media screen and (min-width: 500px) {
+  body {
+    background-color: aquamarine;
+  }
+} */
+@media screen and (max-width: 500px) {
+  body {
+    background-color: brown;
+  }
+}
