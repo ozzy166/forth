@@ -1,8 +1,10 @@
+@import "tailwindcss";
 body {
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-size: 16px;
   background-image: url(./images/bg-pattern-top-desktop.svg);
   background-image: url(./images/bg-pattern-bottom-desktop.svg);
+  background-repeat: no-repeat;
   padding: 110px;
 }
 
@@ -11,6 +13,7 @@ h1 {
   font-size: 350%;
   width: 40%;
 }
+
 .box {
   width: 60%;
 }
@@ -64,6 +67,14 @@ h1 {
   margin-top: 2cm;
   height: 6cm;
 }
+.a {
+  transition: 100ms;
+  box-shadow: 5px 5px 10px black;
+}
+
+.a:hover {
+  height: 20px;
+}
 .s {
   display: flex;
   gap: calc(10px);
@@ -74,6 +85,9 @@ h1 {
   border-radius: 10px;
   margin-right: 2cm;
   margin-bottom: 20px;
+
+  /* position: sticky;
+  top: 30%; */
 }
 .s2 {
   background-color: hsl(300, 24%, 96%);
@@ -107,8 +121,65 @@ h1 {
     background-color: aquamarine;
   }
 } */
-@media screen and (max-width: 500px) {
+/* @media screen and (max-width: 500px) {
   body {
     background-color: brown;
+  } */
+
+@media screen and (max-width: 550px) {
+  .main {
+    display: block;
+    text-align: center;
+  }
+  body {
+    width: 100%;
+    padding: 15px;
+  }
+  .box {
+    width: auto;
+    margin-bottom: 1cm;
+  }
+  div {
+    width: auto;
+  }
+  h1,
+  .we {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 1cm;
+  }
+  .s3,
+  .s1,
+  .s2 {
+    margin: auto;
+    margin-bottom: 0.5cm;
+    padding: 0%;
+    width: 80%;
+    height: 2cm;
+  }
+
+  .s {
+    display: block;
+    width: 100%;
+  }
+  .fir,
+  .fi,
+  .f {
+    width: 80%;
+    height: 5cm;
+    margin: auto;
+    margin-bottom: 0.5cm;
+    text-align: center;
+  }
+  .trail {
+    display: block;
+    text-align: center;
+    padding-top: 0.5px;
+  }
+  .t {
+    margin-bottom: 0.2cm;
+  }
+  .we {
+    text-align: center;
   }
 }
